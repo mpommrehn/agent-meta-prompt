@@ -60,3 +60,37 @@ push per repository, and a per-repository author identity, which also
 turned up that the first two commits had been authored under the other
 account's name; they were re-authored before the push. The whole episode
 is now a section in `MACHINE-CONTEXT.md`.
+
+## 2026-12-04: placeholders for the author's preferences, and a starter template
+
+**Goal, in the author's words.** "I actually want to make some minor
+changes in the meta-prompt repo; it has some of my preferences in it, as
+noticed by boardy.ai. I need to get them replaced with something like
+< your preference here >" (quoted up to that point). And, the same evening, to publish a
+starter `AGENTS.md` and a one-page explainer written for two friends, one
+experienced with Claude and one new to it who already has an `AGENTS.md`.
+
+**Questions and answers.** Where to publish: this repository as its next
+version, not a new one, so the two do not drift (the author: "a"). How the
+page goes live: GitHub Pages from `docs/` on the main branch, with the
+change landing as a pull request the author merges ("a").
+
+**What changed.** In `META-PROMPT.md`: the role sentence, the example
+document type in the skepticism section, and the section on two
+setup-specific rules now carry `<angle-bracket>` placeholders.
+`VOICE-PATTERN.md` and `MACHINE-CONTEXT.md`: the author's own voice rules
+and file paths became placeholders. Added `AGENTS-template.md` and
+`docs/index.html`. Changelog entry v5 in `HOW-IT-WAS-BUILT.md`.
+
+**Verified.** A search of the new files for the author's name, machine
+names and private project names matches only the GitHub link to this
+repository. The style checker ran in doc mode before the commit.
+
+**Also removed.** `EVOLUTION-LOG.md` still named and linked another
+repository as its worked example, which the October README change had
+missed; this repository's own log is the example now (the author: "a").
+
+**Left out.** The template's sources in the author's private files: the
+dated failure records behind each rule are replaced by one anonymous
+example.
+

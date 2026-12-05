@@ -57,10 +57,10 @@ moment to write it in the notes file instead.
 ## Presence checks over path descriptions
 
 Where instructions point at optional material, make the pointer a command,
-not a description. The author's writing-voice section says:
+not a description. A writing-voice section, for example, can say:
 
 ```
-ls -d samples/ 2>/dev/null ; ls context/voice-exemplars.md 2>/dev/null
+ls -d <your-samples-folder>/ 2>/dev/null ; ls <your-voice-guide>.md 2>/dev/null
 ```
 
 and branches on the result. An earlier version described the location in

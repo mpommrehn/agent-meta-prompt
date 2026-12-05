@@ -15,8 +15,8 @@ here.
    comment), and the anti-patterns you would never write. Build it by
    giving an agent eight to ten samples across those types and asking for
    the guide, then validate it yourself.
-2. **An anti-patterns file**, the negative companion: hard rules (the
-   author's is "minimize em-dashes"), the model tells that do not sound
+2. **An anti-patterns file**, the negative companion: hard rules (for
+   example, <a punctuation mark or word you never use>), the model tells that do not sound
    like you, and what to preserve when polishing your own drafts (sincere
    exclamation points, asides, coined terms in quotes, epistemic markers
    like "I expect").
@@ -48,10 +48,8 @@ though it had the same footing.
 
 Two checkers, run before declaring a draft done:
 
-- A personal checker for your recurring tells (the author's catches
-  em-dashes, banned words, runs of bolded-phrase paragraph openers, a
-  missing exclamation point in warm-register text, third-person pronouns
-  in a resume).
+- A personal checker for your recurring tells (<the tells your own
+  drafts show, such as banned words or a punctuation habit>).
 <!-- the phrases below are quoted as examples of what the checker catches -->
 <!-- gstyle-ignore-start -->
 - A general checker for phrases that mark text as model-written whoever
