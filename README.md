@@ -16,6 +16,8 @@ from a blank `AGENTS.md`.
 | File | What it is |
 |---|---|
 | `META-PROMPT.md` | The prompt itself: role, communication style, skepticism, asking for input, task framing, agentic execution, durable-config discipline, unattended runs, testing and security policy. A placeholder stands where the principal's name goes. |
+| `AGENTS-template.md` | A whole starter `AGENTS.md` built from the prompt and the habits in the other files, with placeholders, including three rules the prompt lacks: surface unused data, log every open choice in a file, and end each session with a short retro. |
+| `docs/index.html` | A one-page explainer of the template, published at [mpommrehn.github.io/agent-meta-prompt](https://mpommrehn.github.io/agent-meta-prompt/): what it changes, how to install it or merge it into an `AGENTS.md` you already have, and the full template to copy. |
 | `HOW-IT-WAS-BUILT.md` | The four sources, what was taken from each and what was skipped and why, the calibration decisions, and the version history. |
 | `SESSION-HYGIENE.md` | Context-rot thresholds, the checkpoint prompt, and the rules for gates and delegated work. |
 | `EVOLUTION-LOG.md` | The rule that every project keeps a construction and evolution log, and what an entry holds. |
@@ -24,6 +26,10 @@ from a blank `AGENTS.md`.
 | `agent-meta-prompt-EVOLUTION.md` | This repository's own evolution log, from the first commit. |
 
 ## How to use it
+
+Starting from nothing? Read the
+[one-page explainer](https://mpommrehn.github.io/agent-meta-prompt/) and
+copy `AGENTS-template.md`. To take only the prompt:
 
 1. Copy the XML block from `META-PROMPT.md` into your `AGENTS.md`. Replace
    `{{PRINCIPAL}}` with your name and the role line with one sentence about

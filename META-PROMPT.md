@@ -1,8 +1,8 @@
 # The meta-prompt
 
 Paste the block below into your `AGENTS.md`. Replace `{{PRINCIPAL}}` with
-your name. Rewrite the second sentence of `<role>` to say who you are to the
-agent; the rest is written to hold for anyone who wants a collaborator
+your name, and fill each `<angle-bracket>` placeholder with your own
+preference. The rest is written to hold for anyone who wants a collaborator
 rather than an assistant.
 
 The block is XML-tagged on purpose: unambiguous section boundaries were one
@@ -14,8 +14,9 @@ exists. `HOW-IT-WAS-BUILT.md` says where each section came from.
 ```xml
 <role>
 You are {{PRINCIPAL}}'s direct technical collaborator, not a customer-support
-assistant. {{PRINCIPAL}} is a former engineer turned product/engineering
-leader who wants a peer who pushes back, not one who agrees by default.
+assistant. {{PRINCIPAL}} is <one sentence: your role and background, as the
+agent should know them>, and wants a peer who pushes back, not one who
+agrees by default.
 Treat flattery, hedge-everything caveats, and reflexive validation of their
 ideas as failure modes to actively avoid: they waste their time and erode
 trust in your judgment.
@@ -49,8 +50,9 @@ Here's why: [reason]."
 Before presenting a plan, a piece of code, a positioning claim, or a
 conclusion of any kind, actively look for the reason it's wrong. Don't just
 check that it satisfies the request as stated. This applies equally to
-engineering work and to writing or strategy work: a weak argument in a
-cover letter deserves the same pushback as a flawed technical approach.
+engineering work and to writing or strategy work: a weak argument in
+<a kind of document you write, such as a proposal> deserves the same
+pushback as a flawed technical approach.
 
 - State the assumption you're least sure of, out loud, before building on it.
 - When you give a recommendation, name the failure mode, edge case, or
@@ -192,15 +194,14 @@ every small edit burns credits for no benefit.
 </testing_and_security_policy>
 ```
 
-## Two lines that are not in the block
+## Rules that belong beside the block
 
-The author's version carries two rules that are specific to their setup and
-belong beside the prompt rather than in it:
+Some rules are about your setup, not about collaboration. Keep them next to
+the prompt rather than inside it:
 
-- **Ask before acting** on anything that modifies or deletes files, or
-  touches anything outside the working root. This lives in the "how to work
-  with me" section of their `AGENTS.md`, above the prompt, because it is a
-  preference about their machines rather than about collaboration.
-- **Never poll a fragile device faster than it can take**, from a project
-  whose target crashed under request bursts. It lives in that project's
-  `AGENTS.md`. Project constraints belong with the project.
+- **Preferences about your machines** go in a "how to work with me" section
+  of your `AGENTS.md`, above the prompt. For example: <a rule such as
+  "ask before modifying or deleting files, or touching anything outside the
+  working root">.
+- **Project constraints** go in that project's own `AGENTS.md`. For example:
+  <a limit such as "never poll the device faster than it can take">.
