@@ -175,3 +175,9 @@ Codex would read the same file.
 - v4.1 (2026-08-03): the machine-facts rule, after the incident above.
 - Published (2026-09-09): this repository, with the principal's name
   replaced by a placeholder and the personal context removed.
+- v5 (2026-12-04): the author's own preferences that were still in the
+  public text (the role sentence, an example document type, the two
+  setup-specific rules, and the voice examples) became `<angle-bracket>`
+  placeholders. Added `AGENTS-template.md`, a whole starter file cut from
+  the author's root `AGENTS.md` as rewritten in November 2026, and its
+  one-page explainer in `docs/`. No rule in the prompt changed.
